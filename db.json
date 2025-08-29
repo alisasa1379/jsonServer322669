@@ -1,0 +1,72 @@
+{
+    "menu":[
+        {
+            "id":1,
+            "title" : "فیلیمو",
+            "link": "#"
+        },
+        {
+            "id":2,
+            "title" : "فیلم",
+            "link": "#"
+        },
+        {
+            "id":3,
+            "title" : "سریال",
+            "link": "#"
+        },
+        {
+            "id":4,
+            "title" : "ایرانی",
+            "link": "#"
+        },
+        {
+            "id":5,
+            "title" : "خارجی",
+            "link": "#"
+        },
+        {
+            "id":6,
+            "title" : "مجموعه ها",
+            "link": "#"
+        },
+        {
+            "id":7,
+            "title" : "فیلیمو مدرسه",
+            "link": "#"
+        },
+        {
+            "id":8,
+            "title" : "کودک",
+            "link": "#"
+        },
+        {
+            "id":9,
+            "title" : "جستجو",
+            "link": "#"
+        }
+    ],
+    "actionBtns": [
+        {
+            "id": 1,
+            "title":"ورود"
+        }
+    ],
+    "slider":[
+        {
+            "id":1,
+            "src":"https://static.cdn.asset.filimo.com/ct/uyk9b_desktop_1_v1.jpeg?width=1920&quality=85&sharpen=50&secret=qjEh965MsMKk5nRDVjrDFw",
+            "alt":"slider"
+        },
+        {
+            "id":2,
+            "src":"https://static.cdn.asset.filimo.com/ct/wu5vh_desktop_1_v1.jpeg?width=1920&quality=85&sharpen=50&secret=U91Qz52Y7gmD-ThuaEc-Bg",
+            "alt":"slider"
+        },
+        {
+            "id":3,
+            "src":"https://static.cdn.asset.filimo.com/ct/1owtk_desktop_1_v1.jpeg?width=1920&quality=85&sharpen=50&secret=KojmTK0QrgzpDGFKstFlhg",
+            "alt":"slider"
+        }
+    ]
+}
